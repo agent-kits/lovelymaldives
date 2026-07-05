@@ -1,0 +1,7 @@
+{
+  "name": "lovelymaldives",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Data-driven Maldives resort & guesthouse ranking site generator",
+  "scripts": { "build": "node build.mjs", "serve": "npx serve dist" }
+}

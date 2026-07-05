@@ -1,0 +1,20 @@
+// Real Maldivian atolls. Facts (location, designation, signature marine life) are
+// public geographic record. `blurb` is auto-usable prose; keep factual.
+export const ATOLLS = {
+  "north-male":   { name: "North Malé Atoll",  admin: "Kaafu",  mantas:false, whalesharks:false, biosphere:false, access:"speedboat", note:"Closest atoll to Velana International Airport — most resorts reached by 20–45 min speedboat.", lat:4.42, lng:73.52 },
+  "south-male":   { name: "South Malé Atoll",  admin: "Kaafu",  mantas:false, whalesharks:false, biosphere:false, access:"speedboat", note:"A short hop south of the airport, dense with reefs and quick-transfer luxury islands.", lat:3.95, lng:73.47 },
+  "baa":          { name: "Baa Atoll",         admin: "Baa",    mantas:true,  whalesharks:false, biosphere:true,  access:"seaplane",  note:"UNESCO Biosphere Reserve (2011). Hanifaru Bay draws seasonal manta and whale-shark aggregations, June–November.", lat:5.20, lng:73.05 },
+  "ari":          { name: "Ari Atoll",         admin: "Alifu",  mantas:true,  whalesharks:true,  biosphere:false, access:"seaplane",  note:"One of the largest atolls; South Ari (Maamigili) has year-round whale sharks.", lat:3.85, lng:72.83 },
+  "lhaviyani":    { name: "Lhaviyani Atoll",   admin: "Faadhippolhu", mantas:true, whalesharks:false, biosphere:false, access:"seaplane", note:"Renowned wreck and channel diving; reached by 40 min seaplane or domestic flight + speedboat.", lat:5.35, lng:73.55 },
+  "raa":          { name: "Raa Atoll",         admin: "Raa",    mantas:true,  whalesharks:false, biosphere:false, access:"seaplane",  note:"Northern atoll of untouched reefs, home to several design-forward newer resorts.", lat:5.60, lng:72.95 },
+  "noonu":        { name: "Noonu Atoll",       admin: "Noonu",  mantas:false, whalesharks:false, biosphere:false, access:"seaplane",  note:"Deep, sheltered lagoons favoured by ultra-luxury private-island resorts.", lat:5.85, lng:73.30 },
+  "dhaalu":       { name: "Dhaalu Atoll",      admin: "Dhaalu", mantas:false, whalesharks:false, biosphere:false, access:"domestic",  note:"Central atoll reached via a domestic flight to Kudahuvadhoo plus a short speedboat.", lat:2.90, lng:72.90 },
+  "gaafu":        { name: "Gaafu Atoll",       admin: "Huvadhoo", mantas:true, whalesharks:false, biosphere:false, access:"domestic", note:"One of the world's largest natural atolls, in the remote deep south.", lat:0.55, lng:73.30 },
+  "vaavu":        { name: "Vaavu Atoll",       admin: "Vaavu",  mantas:false, whalesharks:false, biosphere:false, access:"speedboat", note:"Small, sparsely developed atoll famous for Fotteyo and night shark dives.", lat:3.45, lng:73.55 },
+  "laamu":        { name: "Laamu Atoll",       admin: "Laamu",  mantas:false, whalesharks:false, biosphere:false, access:"domestic",  note:"Southern atoll with world-class surf breaks and long connected reef stretches.", lat:1.95, lng:73.40 },
+  "addu":         { name: "Addu Atoll",        admin: "Seenu",  mantas:true,  whalesharks:false, biosphere:true,  access:"domestic",  note:"The southernmost atoll (Gan), a biosphere reserve with resident mantas and a linked-island causeway.", lat:-0.63, lng:73.15 },
+  "shaviyani":    { name: "Shaviyani Atoll",   admin: "Shaviyani", mantas:false, whalesharks:false, biosphere:false, access:"seaplane", note:"Far-north atoll, quiet and undeveloped, home to a handful of large resorts.", lat:6.35, lng:73.05 },
+  "thaa":         { name: "Thaa Atoll",        admin: "Thaa",   mantas:false, whalesharks:false, biosphere:false, access:"domestic",  note:"Off-grid central-south atoll with pristine, lightly-dived reefs.", lat:2.35, lng:73.10 },
+  "fuvahmulah":   { name: "Fuvahmulah",        admin: "Gnaviyani", mantas:false, whalesharks:false, biosphere:true, access:"domestic", note:"A single-island atoll and biosphere reserve, now a bucket-list tiger-shark dive destination.", lat:-0.30, lng:73.42 }
+};
+export const atollList = () => Object.entries(ATOLLS).map(([slug, a]) => ({ slug, ...a }));
